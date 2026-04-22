@@ -1,0 +1,15 @@
+2026-04-22 21:27:28,211 - INFO - ====== WebDriver manager ======
+2026-04-22 21:27:29,548 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-22 21:27:29,955 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-22 21:27:30,370 - INFO - Driver [C:\Users\LENOVO\.wdm\drivers\chromedriver\win64\147.0.7727.57\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-22 21:27:35,626 - INFO - \u2705 automation-testing/selenium/tests/test_user_public.py::test_search_functionality SUKSES
+2026-04-22 21:27:37,823 - INFO - ====== WebDriver manager ======
+2026-04-22 21:27:39,046 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-22 21:27:39,408 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-22 21:27:39,788 - INFO - Driver [C:\Users\LENOVO\.wdm\drivers\chromedriver\win64\147.0.7727.57\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-22 21:27:48,069 - INFO - \u2705 automation-testing/selenium/tests/test_user_public.py::test_accessibility_toggle_mode SUKSES
+2026-04-22 21:27:50,337 - INFO - ====== WebDriver manager ======
+2026-04-22 21:27:51,628 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-22 21:27:51,995 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-22 21:27:52,339 - INFO - Driver [C:\Users\LENOVO\.wdm\drivers\chromedriver\win64\147.0.7727.57\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-22 21:27:57,881 - INFO - \u2705 automation-testing/selenium/tests/test_user_public.py::test_kanal_aduan_popup_interaction SUKSES
