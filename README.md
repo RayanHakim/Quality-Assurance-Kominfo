@@ -42,6 +42,9 @@ Tujuannya adalah memastikan bahwa seluruh fitur dapat digunakan sebagaimana mest
 - Mengisi konten berita menggunakan TinyMCE editor (iframe handling).
 - Validasi redirect halaman setelah aksi tertentu.
 - Handling alert setelah submit form.
+- Searching Berita dari Sisi User
+- Klik Tombol Theme User
+- Klik Tombol Kanal Aduan
 
 #### 📂 Lokasi:
 `automation-testing/selenium/`
